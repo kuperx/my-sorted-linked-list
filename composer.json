@@ -1,0 +1,23 @@
+{
+  "name": "task/my-sorted-linked-list",
+  "type": "library",
+  "description": "Library for implementing linked lists into PHP.",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.3"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12",
+    "phpstan/phpstan": "^2.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "MySortedLinkedList\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "MySortedLinkedList\\Tests\\Unit\\": "tests/"
+    }
+  }
+}
