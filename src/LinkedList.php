@@ -56,7 +56,9 @@ class LinkedList implements LinkedListInterface
     {
         $current = $this->head;
         while ($current !== null) {
-            if ($current->value === $value) return true;
+            if ($current->value === $value) {
+                return true;
+            }
             $current = $current->next;
         }
         return false;

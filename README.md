@@ -12,12 +12,7 @@ $mySortedLinkedList->getHead(); // Get first element from the list
 $mySortedLinkedList->getTail(); // Get last element from the list
 ```
 
-## Run tests ##
+## Run tests and static checkers ##
 ```
-vendor/bin/phpunit tests
-```
-
-## Run PHPStan check ##
-```
-vendor/bin/phpstan analyse
+composer test
 ```

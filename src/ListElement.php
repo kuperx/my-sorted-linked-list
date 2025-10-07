@@ -4,7 +4,8 @@ declare(strict_types=1);
 
 namespace MySortedLinkedList;
 
-final class ListElement {
+final class ListElement
+{
     public ?ListElement $next = null;
     public ?ListElement $prev = null;
 

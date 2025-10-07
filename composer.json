@@ -8,7 +8,8 @@
   },
   "require-dev": {
     "phpunit/phpunit": "^12",
-    "phpstan/phpstan": "^2.1"
+    "phpstan/phpstan": "^2.1",
+    "squizlabs/php_codesniffer": "^4.0"
   },
   "autoload": {
     "psr-4": {
@@ -19,5 +20,12 @@
     "psr-4": {
       "MySortedLinkedList\\Tests\\Unit\\": "tests/"
     }
+  },
+  "scripts": {
+    "test": [
+      "vendor/bin/phpstan analyse",
+      "vendor/bin/phpcs",
+      "vendor/bin/phpunit tests"
+    ]
   }
 }
